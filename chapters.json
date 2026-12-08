@@ -1,0 +1,87 @@
+[
+  {
+    "file": "chapters/reading-plan.md",
+    "title": "Reading plan",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "Introduction"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Convex sets",
+    "part": "I · Theory"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Convex functions",
+    "part": "I · Theory"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Convex optimization problems",
+    "part": "I · Theory"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Duality",
+    "part": "I · Theory"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Approximation and fitting",
+    "part": "II · Applications"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Statistical estimation",
+    "part": "II · Applications"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Geometric problems",
+    "part": "II · Applications"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Unconstrained minimization",
+    "part": "III · Algorithms"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Equality constrained minimization",
+    "part": "III · Algorithms"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Interior-point methods",
+    "part": "III · Algorithms"
+  },
+  {
+    "file": "chapters/appendix-a.md",
+    "title": "A · Mathematical background",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-b.md",
+    "title": "B · Problems involving two quadratic functions",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-c.md",
+    "title": "C · Numerical linear algebra background",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/simplex-lab.md",
+    "title": "Lab · Project onto a simplex",
+    "part": "Experiments"
+  },
+  {
+    "file": "chapters/barrier-lab.md",
+    "title": "Lab · Read the gap along a central path",
+    "part": "Experiments"
+  }
+]
