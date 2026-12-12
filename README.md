@@ -1,6 +1,6 @@
 # Convex Optimization: study companion
 
-Original notes for Stephen Boyd and Lieven Vandenberghe’s *Convex Optimization* (Cambridge University Press, 2004, ISBN 9780521833783). Section IDs and order follow the corrected seventh printing (2009) on the [authors’ book site](https://web.stanford.edu/~boyd/cvxbook/). The topic labels, explanations, checks, diagram, and runnable labs are original. Use the book for proofs and reference material.
+Original notes for Stephen Boyd and Lieven Vandenberghe’s *Convex Optimization* (Cambridge University Press, 2004, ISBN 9780521833783). Section IDs and order follow the corrected seventh printing (2009) on the [authors’ book site](https://web.stanford.edu/~boyd/cvxbook/). The topic labels, explanations, checks, diagram, and runnable labs are original. Each chapter is written to be studied on its own, with derivations, proofs, worked examples and solved practice problems; the book remains the reference for its exercises and wider treatment.
 
 ## Read locally
 
